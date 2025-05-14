@@ -13,8 +13,7 @@ enum Outcome {
     UNSPECIFIED_OUTCOME = 0;
     YES = 1;
     NO = 2;
-    INVALID = 3;
-    UNSPECIFIED = 4;
+    UNSPECIFIED = 3;
 }
 
 message Market {
@@ -22,10 +21,11 @@ message Market {
     string name = 2;
     string description = 3;
     string logo = 4;
-    MarketStatus status = 5;
+    MarketStatus status = 5;    
     double liquidity_b = 6;
-    string created_at = 7;
-    string updated_at = 8;
+    Outcome final_outcome = 7;
+    string created_at = 8;
+    string updated_at = 9;
 }
 
 message GetPaginatedMarketResponse {
